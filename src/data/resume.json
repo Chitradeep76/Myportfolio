@@ -1,0 +1,112 @@
+{
+  "basics": {
+    "name": "Chitradeep Ghosh",
+    "title": "Software Developer | Full Stack & Mobile",
+    "summary": "Full Stack Developer with 2.5+ years of experience delivering scalable web and mobile apps. Expertise in React, React Native, TypeScript, Node.js. Built production-grade systems, optimized performance, and led small teams. Passionate about cross-platform development.",
+    "location": "Dum Dum, Kolkata, West Bengal, India",
+    "email": "c.202ghosh@gmail.com",
+    "phone": "+91-6202329011",
+    "links": [
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/chitradeepghosh45" },
+      { "name": "GitHub", "url": "https://github.com/Chitradeep76" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Transmogrify Global Pvt. Ltd.",
+      "role": "Software Developer",
+      "dates": "Nov 2023 – Present",
+      "location": "Kolkata, West Bengal, India",
+      "bullets": [
+        "Built cross-platform Shuttle Booking App (React Native, iOS & Android).",
+        "Implemented real-time scheduling, seat booking, and driver tracking features.",
+        "Improved frontend performance & modular architecture (React + TypeScript).",
+        "Mentored 4 interns, increased delivery speed & code quality.",
+        "Developed and optimized web and mobile applications using React, Angular, and Ionic.",
+        "Integrated AWS Lambda functions for serverless computing.",
+        "Worked on REST API development & integration.",
+        "Managed source code efficiently using Git & GitHub.",
+        "Collaborated with cross-functional teams to enhance user experience."
+      ]
+    },
+    {
+      "company": "Sikarthy Infotech Pvt. Ltd.",
+      "role": "Software Developer Trainee",
+      "dates": "Jan 2023 – Mar 2023",
+      "location": "Kolkata, West Bengal, India",
+      "bullets": [
+        "Developed full-stack features using React.js and NestJS.",
+        "Handled API integration & backend communication optimization."
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Mentorship Impact",
+      "context": "Mentored 4 interns, significantly increasing delivery speed & code quality."
+    },
+    {
+      "title": "Performance Optimization",
+      "context": "Improved frontend performance & modular architecture using React and TypeScript."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Shuttle Car Booking App",
+      "stack": ["React Native", "Node.js", "React", "TypeScript"],
+      "bullets": [
+        "Real-time booking, ride scheduling, tracking & history.",
+        "React Native + Node.js backend, production-ready scalable architecture."
+      ],
+      "links": []
+    },
+    {
+      "title": "NGO Management System",
+      "stack": ["Node.js", "React"],
+      "bullets": [
+        "Role-based dashboards, responsive UI & Node.js backend APIs.",
+        "Delivered full-stack system in Feb 2023."
+      ],
+      "links": []
+    }
+  ],
+  "skills": [
+    {
+      "group": "Frontend",
+      "items": ["React", "Angular", "TypeScript", "JavaScript", "Ionic", "TailwindCSS", "Bootstrap"]
+    },
+    {
+      "group": "Mobile",
+      "items": ["React Native (iOS/Android)"]
+    },
+    {
+      "group": "Backend",
+      "items": ["Node.js", "NestJS", "Express"]
+    },
+    {
+      "group": "Cloud & Tools",
+      "items": ["AWS (Lambda, S3, API Gateway)", "Git", "GitHub", "Jira", "Postman", "Swagger"]
+    },
+    {
+      "group": "Other",
+      "items": ["Python", "REST APIs", "Firebase", "SQL & NoSQL", "Figma", "WordPress", "SDLC"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Meghnad Saha Institute Of Technology (MSIT)",
+      "degree": "Master of Computer Applications - MCA",
+      "dates": "Oct 2021 - July 2023",
+      "details": "CGPA: 9.60"
+    },
+    {
+      "institution": "Kazi Nazrul University, Asansol",
+      "degree": "BCA, Computer Programming",
+      "dates": "Aug 2017 - Oct 2020",
+      "details": "CGPA: 8.60"
+    }
+  ],
+  "extra": [
+    "Strengths: Problem solving & debugging, Performance optimization, Team leadership & mentoring, Scalable system design, Passion for learning."
+  ]
+}

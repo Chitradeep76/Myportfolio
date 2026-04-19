@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #030305;
+  --color-foreground: #F0F2F5;
+  
+  --color-primary: #00F0FF;
+  --color-primary-foreground: #030305;
+  
+  --color-accent: #00F0FF;
+  --color-accent-foreground: #030305;
+
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Helvetica Neue', Arial, sans-serif;
+}
+
+:root {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-blue-500;
+  }
+  
+  .glass-panel {
+    @apply bg-white/[0.03] backdrop-blur-[20px] border border-white/[0.08] shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+
+  .mesh-bg {
+    background-image: 
+      radial-gradient(circle at 80% 20%, rgba(0, 240, 255, 0.08) 0%, transparent 40%), 
+      radial-gradient(circle at 20% 80%, rgba(123, 97, 255, 0.1) 0%, transparent 40%);
+  }
+  
+  .grid-overlay {
+    background-image: 
+      linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), 
+      linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
+
